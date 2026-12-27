@@ -77,6 +77,13 @@ Smoke test over stdio (needs the dashboard running):
 printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18"}}' '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' | treadmill-mcp
 ```
 
+## Prior art
+
+No existing MCP server for Home Assistant treadmills was found when this was
+written. The safety model (no start/speed tools; pause/stop opt-in) follows the
+same rule used by the companion dashboard: the belt only moves with a human
+present and the safety key inserted.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
