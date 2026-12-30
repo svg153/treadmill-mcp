@@ -87,3 +87,14 @@ present and the safety key inserted.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+[![CI](https://github.com/svg153/treadmill-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/svg153/treadmill-mcp/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  M[MCP client] -->|tools| S[treadmill-mcp server]
+  S -->|read-only status| H[Home Assistant]
+  S -->|safe pause/stop| H
+```
